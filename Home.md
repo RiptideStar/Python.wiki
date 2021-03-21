@@ -12,8 +12,21 @@
 
 * https://www.google.com/search?q=college+scholarships
 * https://www.scholarships.com/scholarship-search
+* https://www.scholarships.com/financial-aid/college-scholarships/scholarships-by-state/oregon-scholarships/
 * https://bigfuture.collegeboard.org/scholarship-search
+* https://opportunity.collegeboard.org/
 * https://www.collegescholarships.com/
+* https://www.collegescholarships.com/local/oregon-scholarships
 * https://www.niche.com/colleges/scholarships/
+* https://www.niche.com/colleges/scholarships/?state=OR
+* http://oregongoestocollege.org/pay/scholarships
+* https://app.oregonstudentaid.gov/Default.aspx
+* https://www.unigo.com/scholarships/by-state/oregon-scholarships
+* https://www.goingmerry.com/
+* https://www.goingmerry.com/blog/scholarships-in-oregon-or/
+* https://www.oregon.gov/highered/plan-pay-for-college/Pages/financial-aid.aspx
+
+
+
 
 
