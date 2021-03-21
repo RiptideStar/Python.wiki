@@ -22,7 +22,7 @@
 * http://oregongoestocollege.org/pay/scholarships
 * https://app.oregonstudentaid.gov/Default.aspx
 * https://www.unigo.com/scholarships/by-state/oregon-scholarships
-* https://www.goingmerry.com/
+* https://www.goingmerry.com/ : When you create a profile on this site, it automatically find matching scholarships for you.
 * https://www.goingmerry.com/blog/scholarships-in-oregon-or/
 * https://www.oregon.gov/highered/plan-pay-for-college/Pages/financial-aid.aspx
 
