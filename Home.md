@@ -1,4 +1,4 @@
-## Use Cases for this projects:
+## Use Cases for this project:
 
 1. Users are able to customize and find scholarships for given criteria
 2. Provide a list predefined criteria 
